@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF3949AB</color>
+    <color name="primary_dark">#FF283593</color>
+    <color name="primary_light">#FF9FA8DA</color>
+    <color name="accent">#FF26A69A</color>
+    <color name="accent_dark">#FF00796B</color>
+    <color name="avatar_bg">#FF7986CB</color>
+    <color name="avatar_icon">#FFE8EAF6</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
